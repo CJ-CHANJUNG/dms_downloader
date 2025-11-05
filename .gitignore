@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# 가상환경
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 빌드 결과물
+build/build/
+build/dist/
+build/*.spec
+build/배포용/
+통합builder/build/
+통합builder/dist/
+통합builder/*.spec
+통합builder/배포용/
+
+# 다운로드 결과물
+DMS_Downloads/
+LIV_Downloads/
+Billing_Downloads/
+
+# 로그 파일
+*.log
+*.txt
+!requirements.txt
+!빠른시작.txt
+
+# 설정 파일
+*_settings.txt
+dms_simple_settings.txt
+dms_liv_settings.txt
+dms_unified_settings.txt
+
+# 압축 파일
+*.zip
+*.rar
+*.7z
+
+# Windows
+Thumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 백업 파일
+*.bak
+*.backup
+*~
+
+# 임시 파일
+*.tmp
+*.temp
+
+# Claude
+.claude/
